@@ -1,5 +1,5 @@
-# Solenne documentation
+# Maison Clere documentation
 
-Public documentation and support form for the Solenne Shopify theme, published with GitHub Pages.
+Public documentation and support form for the Maison Clere Shopify theme, published with GitHub Pages.
 
-Live site: https://dharmikgor.github.io/solenne-docs/
+Live site: https://dharmikgor.github.io/maison-clere-docs/
